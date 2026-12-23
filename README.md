@@ -43,6 +43,7 @@ OpenSTDroid Packages | Description
 [device-stm-bootloader](https://github.com/STMicroelectronics/device-stm-bootloader.git) | BSP (TF-A and U-Boot bootloader)
 [stm32-ddr-phy-binary](https://github.com/STMicroelectronics/stm32-ddr-phy-binary.git) | DDR firmware binaries
 [fiptool](https://github.com/STMicroelectronics/fiptool.git) | FIP generation tool
+[mkfwumdata](https://github.com/STMicroelectronics/mkfwumdata.git) | Firmware update metadata generation tool
 [device-stm-kernel](https://github.com/STMicroelectronics/device-stm-kernel.git) | BSP (Linux kernel)
 [device-stm-tee](https://github.com/STMicroelectronics/device-stm-tee.git) | BSP (OP-TEE or Trusty depending on version)
 [device-stm-openocd](https://github.com/STMicroelectronics/device-stm-openocd.git) | BSP (openocd for debug)
@@ -72,6 +73,16 @@ Other MPU Packages | Description
 ---------------------- | -----------
 [STM32CubeMP2](https://github.com/STMicroelectronics/STM32CubeMP2) | STM32MP2 Cube running in non secure M33 context
 
+### STM32MPU Applications packages
+OpenSTDroid Applications | Description
+----------------------------- | -----------
+[ST Launcher](https://github.com/STMicroelectronics/app-stlauncher.git) | ST Launcher Android Studio Project
+[ST Audio](https://github.com/STMicroelectronics/app-staudio.git) | ST Audio Android Studio Project
+[ST Camera](https://github.com/STMicroelectronics/app-stcamera.git) | ST Camera Android Studio Project
+[ST Graphics](https://github.com/STMicroelectronics/app-stgraphics.git) | ST Graphics Android Studio Project
+[ST Perf](https://github.com/STMicroelectronics/app-stperf.git) | ST Performance Monitor Android Studio Project
+[ST Video](https://github.com/STMicroelectronics/app-stvideo.git) | ST Video Android Studio Project
+
 ### STM32MPU Tools packages 
 STM32MPU Packages | Description
 ---------------------- | -----------
@@ -82,4 +93,4 @@ STM32MPU Packages | Description
 ## Communication and support 
 For communication and support, you can use
 * [ST Support Center](https://my.st.com/ols#/ols/) for any defect
-* [ST Community MPU](https://community.st.com/stm32-mpus-38) forum
+* [ST Community MPU](https://community.st.com/s/topic/0TO0X0000003u2AWAQ/stm32-mpus) forum
